@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Appreciation Page 🐾</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="ambient-blobs" aria-hidden="true">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+  <div class="blob blob-4"></div>
+</div>
+
+<main>
+
+  <section id="hero">
+    <div class="section-card card-sky hero-inner">
+      <p class="eyebrow">a little page, made for</p>
+      <input id="nameInput" class="name-input" type="text" placeholder="type their name" maxlength="28" aria-label="Recipient's name">
+      <h1 class="hero-title">you make everything <span class="highlight">better.</span></h1>
+      <p class="hero-sub">Somewhere between the ordinary days, you turned into one of my favorite people. This whole page is just an excuse to say so — one pat at a time.</p>
+
+      <div class="cat-stage">
+        <div class="speech-bubble" id="speechBubble" aria-live="polite">tap the cat for a pat! 🐾</div>
+        <button type="button" class="cat-wrap" id="heroCatWrap" aria-label="Pat the cat"></button>
+      </div>
+      <p class="pat-counter" id="patCounter" aria-live="polite">0 pats and counting</p>
+    </div>
+  </section>
+
+  <section id="reasons">
+    <div class="section-card card-grape">
+      <div class="tape"></div>
+      <h2>a few reasons, out of many</h2>
+      <p class="section-hint">✏️ tap a card to flip it, then tap the text to make it yours</p>
+      <div class="reason-grid" id="reasonGrid"></div>
+    </div>
+  </section>
+
+  <section id="letter">
+    <div class="section-card card-cream">
+      <div class="tape"></div>
+      <h2>open when you need a smile</h2>
+      <button type="button" class="envelope" id="envelopeBtn" aria-expanded="false" aria-controls="letterPanel">
+        <svg class="envelope-svg" viewBox="0 0 200 140" aria-hidden="true">
+          <rect x="10" y="20" width="180" height="110" rx="14" fill="var(--sky)" stroke="var(--ink)" stroke-width="5"/>
+          <path d="M14,26 L100,90 L186,26" fill="none" stroke="var(--ink)" stroke-width="5" stroke-linejoin="round"/>
+          <circle cx="100" cy="90" r="17" fill="var(--blush-deep)" stroke="var(--ink)" stroke-width="3"/>
+          <path d="M100,84 c-3,-5 -11,-2 -8,4 c1.5,3 8,8 8,8 c0,0 6.5,-5 8,-8 c3,-6 -5,-9 -8,-4 Z" fill="#fff"/>
+        </svg>
+        <span id="envelopeLabel">tap to open</span>
+      </button>
+      <div class="letter-panel" id="letterPanel">
+        <div class="letter-paper">
+          <p contenteditable="true" spellcheck="false">Dear you — I don't say this often enough, so I'm saying it here, in a slightly ridiculous cat-themed website: thank you. Thank you for the small things and the big things, for the messages that make me laugh at the worst possible moments, and for just... being you.</p>
+          <p contenteditable="true" spellcheck="false">You deserve every good thing headed your way. This page has approximately one thousand cats' worth of appreciation packed into it, and it still isn't enough. But it's a start.</p>
+          <p class="letter-sign" contenteditable="true" spellcheck="false">— with love, me</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="section-card card-sky">
+      <div class="tape"></div>
+      <h2>the whole crew says hi</h2>
+      <div class="gallery-stage">
+        <button type="button" class="gallery-nav" id="prevCat" aria-label="Previous cat">‹</button>
+        <div class="gallery-card" id="galleryCard"></div>
+        <button type="button" class="gallery-nav" id="nextCat" aria-label="Next cat">›</button>
+      </div>
+      <div class="dots" id="galleryDots"></div>
+    </div>
+  </section>
+
+  <section id="finale">
+    <div class="section-card card-grape finale">
+      <div class="tape"></div>
+      <h2>that's all for now</h2>
+      <p>Just a page, a few cats, and one very real thank you for being you. There's more where that came from.</p>
+      <button type="button" class="btn" id="sendLoveBtn">send all the love 💜</button>
+      <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+      <p class="toast" id="finaleToast" aria-live="polite"></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>made with too many cat drawings, and a little bit of love.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
