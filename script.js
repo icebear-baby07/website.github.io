@@ -107,11 +107,11 @@
 
   /* ---------- reason cards ---------- */
   var reasons = [
-    "You make hard days feel a little lighter, just by being you.",
-    "You listen in a way that makes people feel like they matter.",
-    "Your laugh is genuinely one of my favorite sounds.",
-    "You show up for people, even on your busiest days.",
-    "You make ordinary moments feel like something worth remembering.",
+    "ure so sarap, eme bwahahha you make hard days feel a little lighter, just by being you.",
+    "You listen in a way that makes people feel like they matter, thankyou bebe.",
+    "Your laugh is genuinely one of my favorite sounds. and ure moan ofc hehe.",
+    "You show up for people, even on your busiest days. im very proud of u.",
+    "You make ordinary moments feel like something worth remembering. u always find a way to make something special especially if u wanna cheer me up.",
     "Honestly? The world is better with you in it."
   ];
   var grid = document.getElementById('reasonGrid');
